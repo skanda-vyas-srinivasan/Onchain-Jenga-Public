@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+frontend-*/node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Build outputs
+dist/
+build/
+.next/
+
+# Hardhat files
+cache/
+artifacts/
+typechain-types/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Claude files
+.claude/
+
+# Backup folders (keeping only main frontend)
+frontend-backup/
+frontend-complete.zip
+frontend-improved-backup/
+frontend-old-backup/
+frontendcomplete2.zip
+
+# Test files (can be added back selectively if needed)
+simple-test.js
+test-contract.js
+test-game.js
+test-game1.js
+test-game6.js
+test-working.js
+debug-game12.js
+debug-tokens.js
